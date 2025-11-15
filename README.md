@@ -15,17 +15,6 @@ The system uses File Handling for data storage and the Java Collections Framewor
 - Loads data from files on startup and saves updates before exit.
 - Includes input validation and exception handling.
 
-## How to run
-1. Compile the program:
-   `javac Book.java Member.java LibraryManager.java Main.java`
-
-2. Run the application:
-   `java Main`
-
-## Files Created
-- `books.txt` – Stores all book information.
-- `members.txt` – Stores all member information.
-
 
 
 
